@@ -1,0 +1,9 @@
+version: 3
+
+tasks:
+
+  build:
+    - cmd: podman build -t scoop --sbom-output sbom.json .
+
+  run:
+    - cmd: podman run --rm -it -v ./archives:/out:z localhost/scoop --chromium-sandbox false https://example.org/ -f warc-gzipped -o out/result.warc.gz
