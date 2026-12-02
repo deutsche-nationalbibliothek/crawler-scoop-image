@@ -28,6 +28,8 @@ jobs:
           # Add all Containerfiles/Dockerfiles as you need it
           - containerfile: Containerfile
             suffix: ""
+          - containerfile: Containerfile.s3cmd
+            suffix: "s3cmd"
 
     permissions:
       contents: read
