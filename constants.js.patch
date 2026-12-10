@@ -1,0 +1,13 @@
+diff --git a/constants.js b/constants.js
+index 3f09f05..1769f6c 100644
+--- a/constants.js
++++ b/constants.js
+@@ -63,7 +63,7 @@ export const TEMPLATES_PATH = join(ASSETS_PATH, 'templates', sep)
+ /**
+  * Path to the temporary folder.
+  */
+-export const TMP_PATH = join(BASE_PATH, 'tmp', sep)
++export const TMP_PATH = process.env.TMPDIR || process.env.TMP || join(BASE_PATH, 'tmp', sep)
+
+ /**
+  * Location of the testing fixtures folder.
