@@ -1,5 +1,7 @@
 FROM node:26
 
+ENV PLAYWRIGHT_BROWSERS_PATH=/usr/local/playwright-browsers
+
 RUN npm install -g @harvard-lil/scoop
 ADD constants.js.patch .
 RUN patch /usr/local/lib/node_modules/@harvard-lil/scoop/constants.js constants.js.patch
